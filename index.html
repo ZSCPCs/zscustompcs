@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="ZS Custom PCs builds custom gaming PCs engineered for the games you play." />
+    <title>ZS Custom PCs | Custom Gaming PCs</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="logo" href="#top" aria-label="ZS Custom PCs home"><span>ZS</span> CUSTOM<em>PCS</em></a>
+      <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+      <nav class="nav" aria-label="Main navigation">
+        <a href="#configurator">Build your PC</a><a href="#process">How it works</a><a class="nav-cta" href="#configurator">Start a build</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">CUSTOM BUILT. BENCHMARKED. READY.</p>
+          <h1>YOUR NEXT WIN<br /><span>STARTS HERE.</span></h1>
+          <p class="hero-text">Purpose-built gaming PCs with clean cable management, stress testing, and real human support from first spec to first boot.</p>
+          <div class="hero-actions"><a class="button button-primary" href="#configurator">Start your build <span>→</span></a></div>
+        </div>
+        <div class="hero-visual" aria-label="Stylized gaming PC case illustration">
+          <div class="pc-case"><div class="case-light light-one"></div><div class="case-light light-two"></div><div class="fan fan-one"></div><div class="fan fan-two"></div><div class="gpu">RTX<br />READY</div><div class="case-label">ZS CUSTOM PCS // 01</div></div>
+          <p>BUILT FOR THE<br /><b>FINAL BOSS.</b></p>
+        </div>
+      </section>
+
+      <section class="configurator section" id="configurator">
+        <div class="config-intro"><p class="eyebrow">BUILD YOUR PC</p><h2>PICK YOUR <span>PARTS.</span></h2><p>Choose the exact parts you want. The total below is an estimate and can be confirmed before you pay your deposit.</p><div class="estimate"><span>ESTIMATED BUILD PRICE</span><strong id="price-output">$1,200</strong><small>Uses normal retail-price estimates and includes a $150 build/setup fee. We verify availability and compatibility before checkout.</small></div></div>
+        <form class="config-form" id="build-form">
+          <label>Processor / CPU<select name="cpu"><option value="180">AMD Ryzen 5 5600X — $180</option><option value="200">AMD Ryzen 5 7600 — $200</option><option value="285">AMD Ryzen 7 7700X — $285</option><option value="340">AMD Ryzen 7 7800X3D — $340</option><option value="510">AMD Ryzen 9 7900X3D — $510</option><option value="180">Intel Core i5-13400F — $180</option><option value="260">Intel Core i5-14600K — $260</option><option value="350">Intel Core i7-14700K — $350</option><option value="510">Intel Core i9-14900K — $510</option><option value="320">Intel Core Ultra 5 245K — $320</option><option value="400">Intel Core Ultra 7 265K — $400</option><option value="600">Intel Core Ultra 9 285K — $600</option></select></label>
+          <label>Graphics card / GPU<select name="gpu"><option value="380">NVIDIA GeForce RTX 5060 (ASUS/MSI/GIGABYTE) — $380</option><option value="650">NVIDIA GeForce RTX 5060 Ti — $650</option><option value="750">NVIDIA GeForce RTX 5070 — $750</option><option value="1000">NVIDIA GeForce RTX 5070 Ti — $1,000</option><option value="1350">NVIDIA GeForce RTX 5080 — $1,350</option><option value="4200">NVIDIA GeForce RTX 5090 — $4,200</option><option value="280">NVIDIA GeForce RTX 4060 — $280</option><option value="580">NVIDIA GeForce RTX 4070 SUPER — $580</option><option value="1100">NVIDIA GeForce RTX 4080 SUPER — $1,100</option><option value="330">AMD Radeon RX 7600 XT (Sapphire/XFX) — $330</option><option value="580">AMD Radeon RX 7800 XT — $580</option><option value="900">AMD Radeon RX 7900 XTX — $900</option><option value="300">Intel Arc B580 — $300</option></select></label>
+          <label>Motherboard<select name="motherboard"><option value="120">MSI PRO B650-S WiFi (AMD Ryzen) — $120</option><option value="140">GIGABYTE B650 Eagle AX (AMD Ryzen) — $140</option><option value="160">ASUS TUF Gaming B650-PLUS WiFi (AMD Ryzen) — $160</option><option value="180">ASRock B650 Steel Legend WiFi (AMD Ryzen) — $180</option><option value="210">MSI MAG B650 Tomahawk WiFi (AMD Ryzen) — $210</option><option value="150">ASUS PRIME B760-PLUS WiFi (Intel 12th–14th Gen) — $150</option><option value="190">GIGABYTE Z790 AORUS Elite AX (Intel 12th–14th Gen) — $190</option><option value="240">MSI MAG Z790 Tomahawk WiFi (Intel 12th–14th Gen) — $240</option><option value="190">MSI PRO Z890-P WiFi (Intel Core Ultra) — $190</option><option value="240">GIGABYTE Z890 AORUS Elite WiFi7 (Intel Core Ultra) — $240</option><option value="270">ASUS TUF Gaming Z890-PLUS WiFi (Intel Core Ultra) — $270</option><option value="290">ASRock Z890 Steel Legend WiFi (Intel Core Ultra) — $290</option></select></label>
+          <label>Memory / RAM<select name="memory"><option value="70">Corsair Vengeance 16GB DDR5 — $70</option><option value="105">G.SKILL Flare X5 32GB DDR5 — $105</option><option value="120" selected>Kingston Fury Beast 32GB DDR5 — $120</option><option value="130">TEAMGROUP T-Force Delta RGB 32GB — $130</option><option value="220">Corsair Vengeance 64GB DDR5 — $220</option><option value="250">G.SKILL Trident Z5 RGB 64GB — $250</option></select></label>
+          <label>Storage<select name="storage"><option value="65">Crucial P3 Plus 1TB NVMe SSD — $65</option><option value="75">WD Black SN770 1TB NVMe SSD — $75</option><option value="95">Samsung 990 EVO 1TB NVMe SSD — $95</option><option value="115">Kingston KC3000 2TB NVMe SSD — $115</option><option value="130">WD Black SN850X 2TB NVMe SSD — $130</option><option value="150">Samsung 990 PRO 2TB NVMe SSD — $150</option><option value="250">Crucial T500 4TB NVMe SSD — $250</option></select></label>
+          <label>PC case<select name="case"><option value="75">Montech AIR 903 MAX — $75</option><option value="85">NZXT H5 Flow — $85</option><option value="105">Corsair 4000D Airflow — $105</option><option value="120">Fractal Design Pop Air — $120</option><option value="150">Lian Li Lancool 216 — $150</option><option value="160">NZXT H6 Flow — $160</option><option value="180">HYTE Y60 panoramic case — $180</option><option value="220">Lian Li O11 Dynamic EVO — $220</option></select></label>
+          <label>Power supply<select name="psu"><option value="75">MSI MAG A650GL 650W Gold — $75</option><option value="95">Corsair RM750e 750W Gold — $95</option><option value="105">be quiet! Pure Power 12 M 750W — $105</option><option value="125">Seasonic Focus GX-850 Gold — $125</option><option value="135">Corsair RM850e 850W Gold — $135</option><option value="180">EVGA SuperNOVA 1000W Gold — $180</option></select></label>
+          <label>CPU cooling<select name="cooling"><option value="35">Thermalright Peerless Assassin air cooler — $35</option><option value="45">Cooler Master Hyper 212 Halo — $45</option><option value="95">Arctic Liquid Freezer III 240 — $95</option><option value="125">Corsair iCUE H100i 240mm RGB — $125</option><option value="140">NZXT Kraken 240 RGB — $140</option><option value="155">Lian Li Galahad II 360mm — $155</option><option value="180">Corsair iCUE H150i 360mm RGB — $180</option></select></label>
+          <label class="check-label"><input type="checkbox" name="rgb" value="20" /><span>Include RGB case fans <b>+$20</b></span></label>
+          <label class="check-label"><input type="checkbox" name="windows" value="50" /><span>Windows 11 Home license + installation <b>+$50</b></span></label>
+          <div class="compatibility-alert" style="grid-column:span 2; border:1px solid #fa2727; background:#2b0a0a; color:#fff; padding:14px; font-size:11px; font-weight:700; letter-spacing:.06em; text-align:center;">MAKE SURE ALL COMPONENTS ARE COMPATIBLE PRIOR TO ORDERING</div>
+          <button class="button button-primary" type="submit">Save this build <span>→</span></button>
+          <p class="form-note" id="form-note" role="status"></p>
+        </form>
+      </section>
+
+      <section class="process section" id="process"><div class="section-heading"><p class="eyebrow">NO MYSTERY. NO CORNERS CUT.</p><h2>FROM IDEA TO <span>IN-GAME.</span></h2></div><div class="process-grid"><div><b>01</b><h3>Tell us your goal</h3><p>Games, resolution, aesthetic, and budget—send us the big picture.</p></div><div><b>02</b><h3>Approve your parts</h3><p>We send a transparent parts list and quote before anything is ordered.</p></div><div><b>03</b><h3>We build & test</h3><p>Your rig is assembled, cable-managed, benchmarked, and stress tested.</p></div><div><b>04</b><h3>Unbox & dominate</h3><p>Get your PC safely packed, documented, and ready to play.</p></div></div></section>
+
+      <section class="quote" id="quote"><div><p class="eyebrow">READY WHEN YOU ARE</p><h2>LOCK IN YOUR<br /><span>BUILD SLOT.</span></h2><p>Choose your parts, review your estimate, and contact ZS Custom PCs to confirm your build before ordering.</p></div><a class="button button-primary" href="mailto:zacharysouza20@gmail.com?subject=Custom%20PC%20Build%20Request">Start your build <span>→</span></a></section>
+    </main>
+    <footer><a class="logo" href="#top"><span>ZS</span> CUSTOM<em>PCS</em></a><p>Custom gaming PCs, built with intent.</p><p>© <span id="year"></span> ZS Custom PCs · zacharysouza20@gmail.com</p></footer>
+    <script src="script.js"></script>
+  </body>
+</html>
